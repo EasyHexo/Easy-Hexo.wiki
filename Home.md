@@ -1,4 +1,1 @@
-Welcome to the Easy-Hexo wiki!
-
-We all can see this wiki is this repository's various norms.
-
+WARNING: This is no longer updated. Please move to our wiki on [Notion](https://www.notion.so/easyhexo/EasyHexo-Team-Home-19f4d2d0601e4099a91b7f2560849bbc).
