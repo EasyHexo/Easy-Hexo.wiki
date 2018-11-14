@@ -1,3 +1,5 @@
+WARNING: This is no longer updated. Please move to our wiki on [Notion](https://www.notion.so/easyhexo/EasyHexo-Team-Home-19f4d2d0601e4099a91b7f2560849bbc).
+
 # Git
 
 本项目采用 Git 协同工作，本文算是对成员的 Git 提交的规范吧
