@@ -1,1 +1,3 @@
-WARNING: This is no longer updated. Please move to our wiki on [Notion](https://www.notion.so/easyhexo/EasyHexo-Team-Home-19f4d2d0601e4099a91b7f2560849bbc).
+Welcome to the wiki for **Easy-Hexo**!
+
+欢迎来到 Easy-Hexo 的 Wiki 首页！
